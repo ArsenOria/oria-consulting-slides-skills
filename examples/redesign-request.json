@@ -1,0 +1,27 @@
+{
+  "slide": {
+    "id": "S02",
+    "current_title": "Pilot results",
+    "audience": "Retail operations leadership",
+    "draft_title": "The return rate fell 7 percentage points in the pilot",
+    "title_evidence_ids": ["rate", "scope"],
+    "reader_action": "Decide whether to run a validation phase before a chain-wide rollout",
+    "layout": "before-after"
+  },
+  "sources": [
+    {"id": "pilot-log", "locator": "Synthetic pilot log, Results and Scope sections"}
+  ],
+  "evidence": [
+    {"id": "rate", "text": "The return rate fell from 18% before the pilot to 11% during it, a decrease of 7 percentage points", "source_id": "pilot-log"},
+    {"id": "scope", "text": "The pilot covered 12 stores over 6 weeks", "source_id": "pilot-log"}
+  ],
+  "changes": [
+    {"finding": "Topic title", "action": "State the observed pilot result in the headline"},
+    {"finding": "Content overlap and small text", "action": "Move the pilot note outside the chart and give it a readable caption"},
+    {"finding": "Off-slide content", "action": "Move the source note inside the bottom margin"},
+    {"finding": "Missing source", "action": "Remove the chain-wide projection from the slide until validation data is available"}
+  ],
+  "gaps": [
+    {"claim": "Chain-wide reduction in returns", "needed": "Measure the return rate across a representative sample of stores over a comparable period"}
+  ]
+}

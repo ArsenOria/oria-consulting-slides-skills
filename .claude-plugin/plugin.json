@@ -1,0 +1,10 @@
+{
+  "name": "oria-consulting-slides",
+  "description": "Audit consulting slides and build evidence-linked layout briefs from local files.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/oria-consulting-slides-skills"
+}

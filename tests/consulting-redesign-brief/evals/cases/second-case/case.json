@@ -1,0 +1,1 @@
+{"script": "skills/consulting-redesign-brief/scripts/build_brief.py", "args": ["input.json"], "expected": "expected.md"}

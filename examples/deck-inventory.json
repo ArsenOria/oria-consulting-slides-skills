@@ -1,0 +1,31 @@
+{
+  "deck": "Retail returns pilot",
+  "source_ids": ["pilot-log"],
+  "slides": [
+    {
+      "id": "S01",
+      "kind": "cover",
+      "title": "Returns workflow pilot",
+      "elements": [
+        {"id": "cover-title", "role": "text", "box": [0.12, 0.22, 0.7, 0.11], "font_pt": 32},
+        {"id": "background", "role": "decoration", "box": [0, 0, 1, 1]}
+      ],
+      "claims": []
+    },
+    {
+      "id": "S02",
+      "kind": "content",
+      "title": "Pilot results",
+      "elements": [
+        {"id": "title", "role": "text", "box": [0.06, 0.07, 0.88, 0.10], "font_pt": 26},
+        {"id": "returns-chart", "role": "chart", "box": [0.08, 0.26, 0.52, 0.44]},
+        {"id": "pilot-note", "role": "text", "box": [0.51, 0.39, 0.30, 0.29], "font_pt": 10},
+        {"id": "source-note", "role": "text", "box": [0.08, 0.97, 0.84, 0.06], "font_pt": 12}
+      ],
+      "claims": [
+        {"id": "returns-rate", "text": "The return rate fell from 18% to 11% in the pilot", "source_ids": ["pilot-log"]},
+        {"id": "rollout-impact", "text": "The same drop is expected across the chain", "source_ids": []}
+      ]
+    }
+  ]
+}

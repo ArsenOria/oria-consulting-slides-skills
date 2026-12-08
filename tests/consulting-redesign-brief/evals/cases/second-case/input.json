@@ -1,0 +1,21 @@
+{
+  "slide": {
+    "id": "S08",
+    "current_title": "Project milestones",
+    "audience": "Operations leads",
+    "draft_title": "Depot review precedes the May 12 decision",
+    "title_evidence_ids": ["schedule"],
+    "reader_action": "Assign a lead for the depot review",
+    "layout": "timeline"
+  },
+  "sources": [
+    {"id": "planning-log", "locator": "Synthetic planning log, Schedule rows 3 and 4"}
+  ],
+  "evidence": [
+    {"id": "schedule", "text": "The depot review is May 5 and the decision is May 12", "source_id": "planning-log"}
+  ],
+  "changes": [
+    {"finding": "Topic title", "action": "State the decision milestone in the headline"}
+  ],
+  "gaps": []
+}

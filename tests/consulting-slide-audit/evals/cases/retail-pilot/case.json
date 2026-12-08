@@ -1,0 +1,1 @@
+{"script": "skills/consulting-slide-audit/scripts/audit_slides.py", "args": ["input.json"], "expected": "expected.md"}

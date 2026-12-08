@@ -1,0 +1,13 @@
+{
+  "skill": "consulting-redesign-brief",
+  "should_trigger": [
+    "Turn the findings on this consulting slide into a redesign brief.",
+    "Suggest a new layout and evidence-backed action title for this audited slide.",
+    "Build an evidence-linked slide design spec from these findings and source notes."
+  ],
+  "should_not_trigger": [
+    "Find layout overlaps in this consulting slide inventory.",
+    "Analyze this presentation's slide size.",
+    "Export a PowerPoint deliverable through the Oria connector."
+  ]
+}

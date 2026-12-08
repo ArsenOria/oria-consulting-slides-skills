@@ -1,0 +1,13 @@
+{
+  "skill": "consulting-slide-audit",
+  "should_trigger": [
+    "Audit this consulting slide inventory for text outside the canvas.",
+    "Which slides have generic titles or overlapping chart labels?",
+    "Check for missing evidence references in this deck inventory."
+  ],
+  "should_not_trigger": [
+    "Build an investor pitch deck outline from these founder notes.",
+    "Turn the consulting slide audit into a redesign brief.",
+    "Generate an editable PowerPoint deck with Oria."
+  ]
+}

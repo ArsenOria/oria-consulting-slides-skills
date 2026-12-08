@@ -1,0 +1,14 @@
+{
+  "name": "oria-consulting-slides-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-consulting-slides",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit consulting slides and build evidence-linked layout briefs from local files."
+    }
+  ]
+}

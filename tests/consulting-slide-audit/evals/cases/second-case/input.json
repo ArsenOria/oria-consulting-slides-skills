@@ -1,0 +1,19 @@
+{
+  "deck": "Shipment updates",
+  "source_ids": ["shipping-log"],
+  "slides": [
+    {
+      "id": "S08",
+      "kind": "agenda",
+      "title": "Agenda",
+      "elements": [
+        {"id": "left-note", "role": "text", "box": [0.02, 0.3, 0.2, 0.2], "font_pt": 12},
+        {"id": "right-note", "role": "text", "box": [0.22, 0.3, 0.2, 0.2], "font_pt": 12}
+      ],
+      "claims": [
+        {"id": "old-forecast", "text": "The trial includes all depots", "source_ids": ["obsolete-log"]}
+      ]
+    },
+    {"id": "S09", "kind": "content", "title": "", "elements": [], "claims": []}
+  ]
+}
