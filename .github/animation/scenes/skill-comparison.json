@@ -1,45 +1,34 @@
 {
   "id": "skill-comparison",
-  "title": "Consulting Slides Claude Skills",
-  "badge": "Illustrative Oria workflow · synthetic pilot",
-  "left_title": "Claude skills on local files",
-  "left_tag": "Audit and redesign brief",
-  "prompt": "Audit the retail returns pilot slide. Turn the findings and source log into a redesign brief.",
-  "left_blocks": [
-    {"type": "skill", "name": "consulting-slide-audit"},
-    {"type": "code", "text": "Slides checked: 2. Findings: 5."},
-    {
-      "type": "rows",
-      "items": [
-        {"text": "S02 · Topic title", "right": "Pilot results"},
-        {"text": "S02 · Content overlap", "right": "returns-chart and pilot-note"},
-        {"text": "S02 · Missing source", "right": "rollout-impact"}
-      ]
-    },
-    {"type": "skill", "name": "consulting-redesign-brief"},
-    {"type": "note", "text": "The return rate fell 7 percentage points in the pilot."}
-  ],
-  "left_footer": "Markdown outputs from the example JSON files.",
-  "right_title": "Oria connector for Claude or ChatGPT",
+  "right_title": "Oria connector",
   "right_kind": "documented",
-  "right_source": "Retail returns pilot brief",
-  "right_steps": ["Supply the brief", "Review the slide", "Export to PowerPoint"],
-  "right_slide": {
-    "kicker": "RETAIL RETURNS PILOT",
-    "title": "The return rate fell 7 percentage points in the pilot",
-    "rows": [
-      {"label": "Before the pilot", "value": "18% return rate"},
-      {"label": "During the pilot", "value": "11% return rate"},
-      {"label": "Scope", "value": "12 stores over 6 weeks"}
-    ],
-    "takeaway": "Chain-wide impact unmeasured"
-  },
-  "right_output": "Editable PowerPoint export",
-  "right_footer": "Illustration of the separately installed Oria connector.",
-  "social": {
-    "headline": "Consulting Slides Claude Skills",
-    "sub": "Audit slide layout and action titles. Build a redesign brief from cited evidence.",
-    "chips": ["consulting-slide-audit", "consulting-redesign-brief"],
-    "foot": "Open source · MIT · oria.one"
+  "story": {
+    "headline": ["Consulting", "slides"],
+    "description": "Audit a draft slide and write a redesign brief from the evidence.",
+    "result": {
+      "label": "Claude slide audit",
+      "value": "5 audit findings",
+      "detail": "2 slides checked. Generic title, overlap and a missing source."
+    },
+    "draft": {
+      "label": "Draft slide",
+      "headline": "Pilot results",
+      "rows": [["Return rate before pilot", "18%"], ["Return rate during pilot", "11%"]],
+      "note": "Unsupported draft claim: “The same drop is expected across the chain.”",
+      "highlight": true
+    },
+    "slide": {
+      "label": "Illustrative redesign with Oria",
+      "eyebrow": "Retail operations / Pilot",
+      "headline": "Return rate fell from 18% to 11%",
+      "exhibit": {
+        "type": "bars",
+        "values": [{"label": "Before", "value": 18, "display": "18%"}, {"label": "During", "value": 11, "display": "11%"}],
+        "callout": "12",
+        "callout_label": "stores in a six-week pilot"
+      },
+      "note": "Source: synthetic pilot log. Chain-wide impact is still unknown."
+    },
+    "flow": ["Run the slide audit", "Prepare the redesign brief", "Export an editable PowerPoint with Oria"]
   }
 }

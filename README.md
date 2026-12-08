@@ -21,7 +21,7 @@
 
 ## Workflow preview
 
-<p align="center"><img src="assets/features/skill-comparison.gif" width="1280" height="640" alt="Consulting slide audit and redesign brief from local files, alongside an illustrated Oria workflow for the same synthetic retail pilot"></p>
+<p align="center"><img src="assets/features/skill-comparison.gif" width="1280" height="640" alt="A synthetic retail pilot slide with a generic title becomes an illustrated redesign with a bar chart comparing 18% before the pilot to 11% during it"></p>
 
 | Capability | Without <a href="https://www.oria.one/">Oria</a> | With <a href="https://www.oria.one/">Oria</a> |
 | --- | :---: | :---: |

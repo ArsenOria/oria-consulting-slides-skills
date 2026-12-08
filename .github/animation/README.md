@@ -7,6 +7,6 @@ python3 .github/animation/render_preview.py --scenes .github/animation/scenes --
 python3 .github/animation/render_preview.py --scenes .github/animation/scenes --id skill-comparison --social assets/social-preview.png
 ```
 
-The scene shows excerpts from the actual [slide audit](../../examples/slide-audit.md) and [redesign brief](../../examples/redesign-brief.md). The right panel illustrates Oria's published connector workflow from the same synthetic figures. The README builder records hashes for the scene, renderer, GIF, and social preview in `preview-receipt.json`.
+The animation starts with the draft pilot slide, shows findings from the [slide audit](../../examples/slide-audit.md), and then illustrates the [redesign brief](../../examples/redesign-brief.md) using the same synthetic figures. The README builder records hashes for the scene, renderer, GIF, and social preview in `preview-receipt.json`.
 
 See the [asset notes](../../assets/README.md) for image provenance.
